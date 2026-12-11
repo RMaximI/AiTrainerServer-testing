@@ -1,4 +1,4 @@
-# AITrainerServer — QA Portfolio
+# AITrainerServer - QA Portfolio
 
 ## О проекте
 
